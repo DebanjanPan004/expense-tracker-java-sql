@@ -1,0 +1,5 @@
+out/
+exports/
+config/db.properties
+*.class
+.DS_Store
